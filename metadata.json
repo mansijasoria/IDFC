@@ -1,0 +1,8 @@
+{
+  "name": "IDFC FIRST UDAAN",
+  "description": "Professional lending platform prototype for doctors, dentists, and chartered accountants with verified onboarding and transparent loan decisioning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
